@@ -1,0 +1,16 @@
+# CRACO IPS Pipeline - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scipy>=1.10
+astropy>=5.2
+iqrm>=0.2
+numba>=0.58
+ipython>=8.0
+
+# Optional: PyBDSF for source finding
+# Requires a Fortran compiler to build from source.
+# Uncomment the line below if you have one available:
+# bdsf>=1.12
