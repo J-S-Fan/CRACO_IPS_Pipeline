@@ -70,14 +70,6 @@ Open `craco4ips_nb.ipynb` in Jupyter and step through each stage manually.
 | 6 | **Source Finding** — PyBDSF island detection |
 | 7 | **Timeseries Analysis** — lightcurves, filtered timeseries, PSD |
 
-## Optional: PyBDSF
-
-Source finding requires [PyBDSF](https://pybdsf.readthedocs.io/), which needs a Fortran compiler to build. If unavailable, the pipeline skips source finding gracefully.
-
-```bash
-pip install bdsf
-```
-
 ## Data
 
 UVFITS observation files and calibration arrays are not included in this repository due to their size. Place them in a local directory and pass the paths as arguments.
