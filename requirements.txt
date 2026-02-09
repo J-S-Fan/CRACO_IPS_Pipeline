@@ -9,8 +9,4 @@ astropy>=5.2
 iqrm>=0.2
 numba>=0.58
 ipython>=8.0
-
-# Optional: PyBDSF for source finding
-# Requires a Fortran compiler to build from source.
-# Uncomment the line below if you have one available:
-# bdsf>=1.12
+bdsf>=1.12
